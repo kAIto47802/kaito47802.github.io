@@ -57,7 +57,26 @@
           "featured": true,
           "github": {
             "repo": "kAIto47802/rcmax-with-predictions"
-          }
+          },
+          "poster": {
+            "text": "NeurIPS%202026",
+            "color": "68448b",
+            "link": "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/153033.png?t=1796151045.7773275"
+          },
+          "slide": {
+            "text": "NeurIPS%202026",
+            "name": "Slides",
+            "color": "68448b",
+            "link": "https://neurips.cc/media/neurips-2026/Slides/153033.pdf"
+          },
+          "otherLinks": [
+            {
+              "text": "NeurIPS%202026",
+              "name": "Project%20Page",
+              "color": "68448b",
+              "link": "https://neurips.cc/virtual/2026/loc/sydney/poster/153033"
+            }
+          ]
         },
         {
           "title": "Conditional PED-ANOVA: Hyperparameter Importance in Hierarchical & Dynamic Search Spaces",
