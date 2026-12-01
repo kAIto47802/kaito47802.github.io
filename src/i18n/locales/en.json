@@ -42,6 +42,13 @@
     "content": {
       "internationalConference": [
         {
+          "title": "To Schedule or Not to Schedule: A Simple Learning-Augmented Algorithm for Online Scheduling with Rejections",
+          "authors": "<underline>Kaito Baba</underline>, Evripidis Bampis, Giorgos Mitropoulos, and Aris Pagourtzis",
+          "conference": "Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI)",
+          "year": "2027 (to appear)",
+          "featured": true
+        },
+        {
           "title": "Learning-Augmented Approximation for Unrelated-Machines Makespan Scheduling",
           "authors": "<underline>Kaito Baba</underline>, Evripidis Bampis, and Giorgos Mitropoulos",
           "conference": "Proceedings of the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS)",
