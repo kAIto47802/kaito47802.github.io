@@ -18,6 +18,7 @@ interface PublicationProps extends PublicationType {
 const Publication = ({
   index,
   title,
+  authorNote,
   conference,
   year,
   featured,
@@ -32,6 +33,7 @@ const Publication = ({
   type,
 }: PublicationProps) => {
   const authorsKey = `publications.content.${type}.${index}.authors`;
+  const Authors = index % 2 ? SlideInRight : SlideInLeft;
   return (
     <ArrowContent className={styles.publication}>
       {index % 2 ? (
@@ -43,21 +45,18 @@ const Publication = ({
           {title}
         </SlideInRight>
       )}
-      {index % 2 ? (
-        <SlideInRight className={styles.authors}>
-          <Trans
-            i18nKey={authorsKey}
-            components={{ underline: <span className={styles.underline} /> }}
-          />
-        </SlideInRight>
-      ) : (
-        <SlideInLeft className={styles.authors}>
-          <Trans
-            i18nKey={authorsKey}
-            components={{ underline: <span className={styles.underline} /> }}
-          />
-        </SlideInLeft>
-      )}
+      <Authors className={styles.authors}>
+        <Trans
+          i18nKey={authorsKey}
+          components={{ underline: <span className={styles.underline} />, sup: <sup /> }}
+        />
+        {authorNote && (
+          <>
+            <br />
+            <small>{authorNote}</small>
+          </>
+        )}
+      </Authors>
       {index % 2 ? (
         <SlideInLeft className={styles.conference}>
           {conference}, {year}

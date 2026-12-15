@@ -28,6 +28,10 @@
       "text": "プレプリント",
       "subtext": "Preprints"
     },
+    "technicalReport": {
+      "text": "テクニカルレポート",
+      "subtext": "Technical Reports"
+    },
     "article": {
       "text": "記事",
       "subtext": "Articles"
@@ -103,6 +107,30 @@
         }
       ]
     }
+  },
+  "openSourceContributions": {
+    "homepageTitle": "オープンソースへの貢献",
+    "content": [
+      {
+        "name": "Optuna",
+        "url": "https://github.com/optuna/optuna",
+        "role": "コア開発チームの一員",
+        "descriptions": [
+          "GPSamplerに単目的・多目的最適化の制約処理を実装し、ベンチマークを実施しました。",
+          "Optuna v5のデフォルトのハイパーパラメータ重要度評価手法であるConditional PED-ANOVAを実装しました。",
+          "GPSamplerの多目的最適化や並列化に関する変更を含め、さまざまなプルリクエストをレビューしました。"
+        ]
+      },
+      {
+        "name": "Rustuna",
+        "url": "https://github.com/optuna/rustuna",
+        "role": "コア開発チームの一員",
+        "descriptions": [
+          "Conditional PED-ANOVAを含むハイパーパラメータ重要度評価モジュールをRustで実装しました。",
+          "TPE（Tree-structured Parzen Estimator）の実装をレビューし、コア機能の設計議論にも参加しました。"
+        ]
+      }
+    ]
   },
   "academicService": {
     "title": "学術サービス",

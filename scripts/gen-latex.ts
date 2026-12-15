@@ -110,6 +110,7 @@ let output = render(data);
 
 output = output
   .replace(/<underline>([\s\S]*?)<\/underline>/g, '\\underline{$1}')
+  .replace(/<sup>([^<]*)<\/sup>/g, '\\textsuperscript{$1}')
   .replace(/&/g, '\\&')
   .replace(/–/g, '--');
 

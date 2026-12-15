@@ -11,6 +11,7 @@ export interface NamedExternalLink extends ExternalLink {
 export interface Publication {
   title: string;
   authors: string;
+  authorNote?: string;
   conference: string;
   year: number;
   featured?: boolean;
@@ -36,6 +37,13 @@ export interface AwardsAndHonors {
 
 export interface AcademicService {
   title: string;
+  descriptions: string[];
+}
+
+export interface OpenSourceContribution {
+  name: string;
+  url: string;
+  role?: string;
   descriptions: string[];
 }
 

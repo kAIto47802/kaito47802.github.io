@@ -1,7 +1,8 @@
 \documentclass{article}
+\linespread{0.95}
 
 \usepackage{geometry}
-\geometry{left=12mm, right=12mm, top=10mm, bottom=16mm}
+\geometry{left=12mm, right=12mm, top=10mm, bottom=14mm}
 \usepackage{hyperref}
 
 \usepackage{graphicx}
@@ -17,7 +18,7 @@
 
 \usepackage{titlesec}
 \titleformat{\section}{\normalfont\large\bfseries\scshape\color{primary}}{}{0em}{}[\vspace{-3pt}\titlerule]
-\titlespacing*{\section}{0pt}{1.5ex plus 0.5ex minus 0.2ex}{2ex plus 0.2ex}
+\titlespacing*{\section}{0pt}{1.2ex plus 0.4ex minus 0.2ex}{1.5ex plus 0.2ex}
 
 \usepackage{xparse}
 \usepackage{xcolor}
@@ -188,7 +189,7 @@
 \end{itemize}
 
 \textbf{ {{~{publications.preprint.text}~}} }
-\begin{itemize}
+\begin{itemize}[beginpenalty=10000]
   {{#each publications.content.preprint}}
   \pubitem{{#if this.featured}}*{{/if}}{%
     {{{this.authors}}}%
@@ -219,6 +220,32 @@
   {{/each}}
 \end{itemize}
 
+{{#if publications.content.technicalReport}}
+\textbf{ {{~{publications.technicalReport.text}~}} }
+\begin{itemize}[beginpenalty=10000, after=\vspace{1pt}]
+  {{#each publications.content.technicalReport}}
+  \pubitem{%
+    {{{this.authors}}}%
+  }{%
+    {{{this.title}}}%
+  }{%
+    {{{this.conference}}}%
+  }{%
+    {{{this.year}}}%
+  }{{#if this.arxiv}}[https://arxiv.org/abs/{{{this.arxiv}}}]{{/if}}
+  {{#if githubStars}}
+    (\href{https://github.com/{{this.github.repo}}%
+    }{%
+      GitHub stars: {{githubStars}}%
+    })
+  {{/if}}
+  {{#if this.authorNote}}
+    \par{\footnotesize \textit{ {{~{this.authorNote}~}} }\par}
+  {{/if}}
+  {{/each}}
+\end{itemize}
+
+{{/if}}
 \textbf{ {{~{publications.article.text}~}} }
 \begin{itemize}
   {{#each publications.content.article}}

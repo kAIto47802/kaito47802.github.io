@@ -31,6 +31,10 @@
       "text": "Preprints",
       "subtext": ""
     },
+    "technicalReport": {
+      "text": "Technical Reports",
+      "subtext": ""
+    },
     "article": {
       "text": "Articles",
       "subtext": ""
@@ -45,8 +49,12 @@
           "title": "To Schedule or Not to Schedule: A Simple Learning-Augmented Algorithm for Online Scheduling with Rejections",
           "authors": "<underline>Kaito Baba</underline>, Evripidis Bampis, Giorgos Mitropoulos, and Aris Pagourtzis",
           "conference": "Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI)",
-          "year": "2027 (to appear)",
-          "featured": true
+          "year": "2027",
+          "arxiv": "2612.18804",
+          "featured": true,
+          "github": {
+            "repo": "kAIto47802/scheduling-with-rejection-and-predictions"
+          }
         },
         {
           "title": "Learning-Augmented Approximation for Unrelated-Machines Makespan Scheduling",
@@ -249,6 +257,19 @@
           "scholar": "UeHWp8X0CEIC"
         }
       ],
+      "technicalReport": [
+        {
+          "title": "Optuna GPSampler: Fast yet High-Performing Gaussian Process-Based Bayesian Optimization",
+          "authors": "Shuhei Watanabe<sup>*</sup>, <underline>Kaito Baba</underline><sup>*</sup>, Eri Sawada, Yunzhuo Wang, Yoshihiko Ozaki, and Masashi Shibata",
+          "authorNote": "* Equal contribution.",
+          "conference": "arXiv:2612.21793",
+          "year": "2026",
+          "arxiv": "2612.21793",
+          "github": {
+            "repo": "kAIto47802/optuna-gp-sampler-tech-report"
+          }
+        }
+      ],
       "article": [
         {
           "title": "[Optuna v5 & Rustuna] PED-ANOVA Is Now the Default Hyperparameter Importance Evaluator",
@@ -297,6 +318,7 @@
   },
   "openSourceContributions": {
     "title": "Open-Source Software Contributions",
+    "homepageTitle": "Open-Source Contributions",
     "content": [
       {
         "name": "Optuna",

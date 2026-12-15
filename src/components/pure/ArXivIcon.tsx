@@ -4,7 +4,7 @@ import styles from './ArXivIcon.module.css';
 const ArXivIcon = ({ num, className }: { num: string; className?: string }) => (
   <>
     <a
-      href={`http://arxiv.org/abs/${num}`}
+      href={`https://arxiv.org/abs/${num}`}
       className={`${styles.arxiv} ${className ?? ''}`}
     >
       <Image

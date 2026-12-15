@@ -3,11 +3,13 @@ import styles from '@/app/page.module.css';
 import Providers from '@/app/providers';
 import Publication from '@/components/pageDependents/Publication';
 import { Locale } from '@/i18n/config';
+import { Fragment } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import AcademicService from '@/components/pageDependents/AcademicService';
 import AwardsAndHonors from '@/components/pageDependents/AwardsAndHonors';
 import Education from '@/components/pageDependents/Education';
+import OpenSourceContribution from '@/components/pageDependents/OpenSourceContribution';
 import OtherExperience from '@/components/pageDependents/OtherExperience';
 import TechnicalSkills from '@/components/pageDependents/TechnicalSkills';
 import TitleBox from '@/components/pageDependents/TitleBox';
@@ -22,6 +24,7 @@ import {
   AcademicService as AcademicServiceType,
   AwardsAndHonors as AwardsAndHonorsType,
   Education as EducationType,
+  OpenSourceContribution as OpenSourceContributionType,
   OtherExperience as OtherExperienceType,
   Publication as PublicationType,
   WorkExperience as WorkExperienceType,
@@ -29,13 +32,10 @@ import {
 
 const HomeContent = () => {
   const { t } = useTranslation();
-  const preprints =
-    (t('publications.content.preprint', {
-      returnObjects: true,
-    }) as PublicationType[] | undefined) ?? [];
   const sectionLinks = [
     { id: 'biography', text: t('biography.title') },
     { id: 'publications', text: t('publications.title') },
+    { id: 'open-source-contributions', text: t('openSourceContributions.homepageTitle') },
     { id: 'awards-and-honors', text: t('awardsAndHonors.title') },
     { id: 'work-experience', text: t('workExperience.title') },
     { id: 'education', text: t('education.title') },
@@ -55,14 +55,11 @@ const HomeContent = () => {
         </div>
         <div className={styles.content}>
           <nav className={styles.sectionNav} aria-label='Section navigation'>
-            {sectionLinks.map(({ id, text }, index) => [
+            {sectionLinks.map(({ id, text }) => (
               <a key={id} className={styles.sectionNavItem} href={`#${id}`}>
                 {text}
-              </a>,
-              index === 4 && (
-                <br key={`${id}-break`} className={styles.sectionNavBreak} />
-              ),
-            ])}
+              </a>
+            ))}
           </nav>
           <div id='biography' className={styles.contentBox}>
             <AnimatedHeader text={t('biography.title')} />
@@ -109,22 +106,25 @@ const HomeContent = () => {
             ).map((publication, index) => (
               <Publication key={index} index={index} type='journal' {...publication} />
             ))}
-            {!!preprints.length && (
-              <>
-                <Heading2
-                  text={t('publications.preprint.text')}
-                  subtext={t('publications.preprint.subtext')}
-                />
-                {preprints.map((publication, index) => (
-                  <Publication
-                    key={index}
-                    index={index}
-                    type='preprint'
-                    {...publication}
+            {(['preprint', 'technicalReport'] as const).map((type) => {
+              const publications = t(`publications.content.${type}`, {
+                returnObjects: true,
+              }) as PublicationType[] | undefined;
+              if (!Array.isArray(publications) || publications.length === 0) {
+                return null;
+              }
+              return (
+                <Fragment key={type}>
+                  <Heading2
+                    text={t(`publications.${type}.text`)}
+                    subtext={t(`publications.${type}.subtext`)}
                   />
-                ))}
-              </>
-            )}
+                  {publications.map((publication, index) => (
+                    <Publication key={index} index={index} type={type} {...publication} />
+                  ))}
+                </Fragment>
+              );
+            })}
             <Heading2
               text={t('publications.article.text')}
               subtext={t('publications.article.subtext')}
@@ -151,6 +151,19 @@ const HomeContent = () => {
                 type='domesticConference'
                 {...publication}
               />
+            ))}
+          </div>
+          <div
+            id='open-source-contributions'
+            className={`${styles.contentBox} ${styles.openSourceContributions}`}
+          >
+            <AnimatedHeader text={t('openSourceContributions.homepageTitle')} />
+            {(
+              t('openSourceContributions.content', {
+                returnObjects: true,
+              }) as OpenSourceContributionType[]
+            ).map((contribution) => (
+              <OpenSourceContribution key={contribution.url} {...contribution} />
             ))}
           </div>
           <div id='awards-and-honors' className={styles.contentBox}>

@@ -1,0 +1,38 @@
+.contribution {
+  margin: 0.8em 1.4em 0;
+}
+
+.projectName {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.projectName a {
+  color: #18345f;
+  text-underline-offset: 0.16em;
+}
+
+.role {
+  margin: 0.15rem 0 0;
+  font-size: 0.9em;
+  color: #263e69;
+}
+
+.role::first-letter {
+  text-transform: uppercase;
+}
+
+.descriptions {
+  margin: 0.3rem 0 0;
+  padding-inline-start: 1.2em;
+}
+
+.descriptions li + li {
+  margin-top: 0.15em;
+}
+
+@media (max-width: 665px) {
+  .contribution {
+    margin-inline: 0.8em 0.2em;
+  }
+}

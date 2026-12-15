@@ -84,10 +84,10 @@
 }
 
 .sectionNav {
-  display: grid;
+  display: flex;
   position: relative;
   z-index: 2;
-  grid-template-columns: repeat(8, max-content);
+  flex-wrap: wrap;
   gap: 0.5rem;
   justify-content: center;
   width: 80%;
@@ -149,25 +149,14 @@
   transform: translate3d(0, -0.06rem, 0);
 }
 
-.sectionNavBreak {
-  display: none;
-}
-
 @media (min-width: 752px) and (max-width: 1420px) {
   .sectionNav {
-    display: block;
     padding: 0.62rem 0;
-    text-align: center;
   }
 
   .sectionNavItem {
-    margin: 0.16rem 0.24rem;
     padding: 0.42rem 0.74rem;
     line-height: 1.15;
-  }
-
-  .sectionNavBreak {
-    display: block;
   }
 }
 
@@ -221,14 +210,26 @@
 }
 @media (max-width: 751px) {
   .sectionNav {
+    display: grid;
     row-gap: 0.38rem;
     padding: 0.62rem 0;
-    grid-template-columns: repeat(4, max-content);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .sectionNavItem {
     padding: 0.42rem 0.74rem;
     line-height: 1.15;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 520px) {
+  .openSourceContributions > h1 {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding-inline: 0.8rem;
+    font-size: clamp(1.1rem, 5.5vw, 1.6rem);
+    text-align: center;
   }
 }
 
