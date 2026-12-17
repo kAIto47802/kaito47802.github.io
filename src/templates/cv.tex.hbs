@@ -1,5 +1,5 @@
 \documentclass{article}
-\linespread{0.95}
+\linespread{0.93}
 
 \usepackage{geometry}
 \geometry{left=12mm, right=12mm, top=10mm, bottom=14mm}
@@ -114,6 +114,9 @@
     }%
   {{/if}}%
   {{#if (or githubStars scholarCitations)}}){{/if}}%
+  {{#if this.authorNote}}
+    \par{\footnotesize \textit{ {{~{this.authorNote}~}} }\par}
+  {{/if}}
   {{/each}}
 \end{itemize}
 
@@ -150,7 +153,7 @@
 \end{itemize}
 
 \textbf{ {{~{publications.journal.text}~}} }
-\begin{itemize}
+\begin{itemize}[beginpenalty=10000]
   {{#each publications.content.journal}}
   \pubitem{{#if this.featured}}*{{/if}}{%
     {{{this.authors}}}%

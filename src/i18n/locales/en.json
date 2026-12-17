@@ -46,6 +46,22 @@
     "content": {
       "internationalConference": [
         {
+          "title": "Near-Optimal Learning-Augmented Online Scheduling with and without Rejection",
+          "authors": "<underline>Kaito Baba</underline>, Evripidis Bampis, Giorgos Mitropoulos, and Aris Pagourtzis",
+          "conference": "The Fifteenth International Conference on Learning Representations (ICLR)",
+          "year": "2027",
+          "featured": true
+        },
+        {
+          "title": "No Sigmoid Required: Exact Feasibility for Constrained qEHVI",
+          "authors": "Shuhei Watanabe<sup>*</sup> and <underline>Kaito Baba</underline><sup>*</sup>",
+          "authorNote": "* Equal contribution.",
+          "conference": "The Fifteenth International Conference on Learning Representations (ICLR)",
+          "year": "2027",
+          "arxiv": "2612.10384",
+          "featured": true
+        },
+        {
           "title": "To Schedule or Not to Schedule: A Simple Learning-Augmented Algorithm for Online Scheduling with Rejections",
           "authors": "<underline>Kaito Baba</underline>, Evripidis Bampis, Giorgos Mitropoulos, and Aris Pagourtzis",
           "conference": "Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI)",
