@@ -48,7 +48,7 @@
         {
           "title": "Near-Optimal Learning-Augmented Online Scheduling with and without Rejection",
           "authors": "<underline>Kaito Baba</underline>, Evripidis Bampis, Giorgos Mitropoulos, and Aris Pagourtzis",
-          "conference": "The Fifteenth International Conference on Learning Representations (ICLR)",
+          "conference": "Proceedings of the 15th International Conference on Learning Representations (ICLR)",
           "year": "2027",
           "featured": true
         },
@@ -56,7 +56,7 @@
           "title": "No Sigmoid Required: Exact Feasibility for Constrained qEHVI",
           "authors": "Shuhei Watanabe<sup>*</sup> and <underline>Kaito Baba</underline><sup>*</sup>",
           "authorNote": "* Equal contribution.",
-          "conference": "The Fifteenth International Conference on Learning Representations (ICLR)",
+          "conference": "Proceedings of the 15th International Conference on Learning Representations (ICLR)",
           "year": "2027",
           "arxiv": "2612.10384",
           "featured": true
@@ -75,7 +75,7 @@
         {
           "title": "Learning-Augmented Approximation for Unrelated-Machines Makespan Scheduling",
           "authors": "<underline>Kaito Baba</underline>, Evripidis Bampis, and Giorgos Mitropoulos",
-          "conference": "Proceedings of the Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS)",
+          "conference": "Proceedings of the 40th Annual Conference on Neural Information Processing Systems (NeurIPS)",
           "year": "2026",
           "arxiv": "2606.13133",
           "featured": true,
@@ -363,7 +363,7 @@
       {
         "title": "Reviewer",
         "descriptions": [
-          "The Fifteenth International Conference on Learning Representations (ICLR 2027)"
+          "The 15th International Conference on Learning Representations (ICLR 2027)"
         ]
       },
       {
